@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>CommunityPilot Dashboard v3</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">CP</div>
+      <div>
+        <h2>CommunityPilot</h2>
+        <span>AI Community OS</span>
+      </div>
+    </div>
+
+    <nav>
+      <button class="nav-item active" data-page="overview">🏠 Overview</button>
+      <button class="nav-item" data-page="communities">👥 Communities</button>
+      <button class="nav-item" data-page="guard">🛡 Pilot Guard</button>
+      <button class="nav-item" data-page="ai">🤖 Pilot AI</button>
+      <button class="nav-item" data-page="engage">🚀 Pilot Engage</button>
+      <button class="nav-item" data-page="pulse">❤️ Pilot Pulse</button>
+      <button class="nav-item" data-page="billing">💳 Billing</button>
+      <button class="nav-item" data-page="settings">⚙ Settings</button>
+    </nav>
+
+    <div class="plan-card">
+      <p>Business Plan</p>
+      <h3>$49/mo</h3>
+      <span>Renews July 25</span>
+      <button>Upgrade</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Command Center</p>
+        <h1 id="pageTitle">Overview</h1>
+      </div>
+      <div class="top-actions">
+        <input placeholder="Search anything..." />
+        <button class="icon">🔔</button>
+        <button class="profile">E</button>
+      </div>
+    </header>
+
+    <section id="overview" class="page active">
+      <div class="hero">
+        <div>
+          <span class="badge">Pilot Pulse says</span>
+          <h2>Your communities are performing strongly today.</h2>
+          <p>Engagement is up 18%. Best action: run a giveaway tonight and post one AI-generated discussion prompt.</p>
+          <button class="primary">Apply Recommendation</button>
+        </div>
+        <div class="score-card">
+          <div class="ring"><span>94%</span></div>
+          <p>Community Health</p>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <article><p>Communities</p><h3>4</h3><span class="good">+1 this week</span></article>
+        <article><p>Total Members</p><h3>18,324</h3><span class="good">+8.4%</span></article>
+        <article><p>Messages Today</p><h3>2,917</h3><span class="good">+18%</span></article>
+        <article><p>Spam Blocked</p><h3>53</h3><span class="good">Protected</span></article>
+      </div>
+
+      <div class="grid">
+        <article class="panel wide">
+          <div class="panel-head"><h2>Engagement Trend</h2><button class="ghost">7 days</button></div>
+          <div class="chart">
+            <i style="height:44%"></i><i style="height:58%"></i><i style="height:50%"></i>
+            <i style="height:76%"></i><i style="height:64%"></i><i style="height:90%"></i><i style="height:72%"></i>
+          </div>
+        </article>
+        <article class="panel">
+          <h2>Live Activity</h2>
+          <ul class="feed">
+            <li>🛡 Removed random advert</li>
+            <li>🤖 Answered repeated FAQ</li>
+            <li>👥 12 new members joined</li>
+            <li>🚀 Icebreaker posted</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="communities" class="page">
+      <div class="panel">
+        <div class="panel-head"><h2>Managed Communities</h2><button class="primary">Add Community</button></div>
+        <table>
+          <thead><tr><th>Community</th><th>Members</th><th>Health</th><th>AI Answers</th><th>Spam</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Crypto Titans</td><td>8,421</td><td>96%</td><td>84</td><td>23</td><td><span class="pill">Healthy</span></td></tr>
+            <tr><td>Gaming Hub</td><td>4,220</td><td>91%</td><td>42</td><td>11</td><td><span class="pill">Active</span></td></tr>
+            <tr><td>Startup Circle</td><td>3,084</td><td>88%</td><td>31</td><td>8</td><td><span class="pill warn">Watch</span></td></tr>
+            <tr><td>Learning Lounge</td><td>2,599</td><td>94%</td><td>25</td><td>11</td><td><span class="pill">Healthy</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="guard" class="page">
+      <div class="kpis">
+        <article><p>Spam deleted</p><h3>53</h3><span class="good">Today</span></article>
+        <article><p>Adverts removed</p><h3>17</h3><span>Auto-detected</span></article>
+        <article><p>Scam links</p><h3>21</h3><span class="good">Blocked</span></article>
+        <article><p>Warnings</p><h3>9</h3><span>Issued</span></article>
+      </div>
+      <div class="panel"><h2>Pilot Guard Rules</h2><div class="settings-grid">
+        <label><input type="checkbox" checked> Block random adverts</label>
+        <label><input type="checkbox" checked> Delete scam links</label>
+        <label><input type="checkbox" checked> Warn repeated offenders</label>
+        <label><input type="checkbox"> Auto-ban after 3 warnings</label>
+      </div></div>
+    </section>
+
+    <section id="ai" class="page">
+      <div class="split">
+        <div class="panel">
+          <h2>Pilot AI Assistant</h2>
+          <p>Ask Pilot to create posts, answer FAQs, summarize activity, or suggest engagement ideas.</p>
+          <div class="chat">
+            <div class="bot">I noticed members keep asking how to start. Want me to update the FAQ?</div>
+            <div class="user">Yes, create a short answer.</div>
+            <div class="bot">Done. I added a friendly setup answer to the FAQ draft.</div>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>AI Stats</h2>
+          <ul class="clean-list">
+            <li><span>Questions answered</span><strong>182</strong></li>
+            <li><span>Posts generated</span><strong>14</strong></li>
+            <li><span>FAQs suggested</span><strong>7</strong></li>
+            <li><span>Reports written</span><strong>4</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="engage" class="page">
+      <div class="panel">
+        <h2>Pilot Engage</h2>
+        <p>Keep your community active with intelligent prompts, polls, giveaways and challenges.</p>
+        <div class="action-grid">
+          <button class="primary">Create Icebreaker</button>
+          <button class="ghost">Start Poll</button>
+          <button class="ghost">Launch Giveaway</button>
+          <button class="ghost">Post Daily Question</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="pulse" class="page">
+      <div class="panel">
+        <h2>Daily Pulse Report</h2>
+        <p><strong>Summary:</strong> Community health is strong. Engagement improved by 18%, with most activity around evening hours.</p>
+        <p><strong>Recommendation:</strong> Run one giveaway and update FAQ answers for repeated onboarding questions.</p>
+        <p><strong>Risk:</strong> Random adverts increased slightly today. Keep Pilot Guard strict.</p>
+      </div>
+    </section>
+
+    <section id="billing" class="page">
+      <div class="pricing">
+        <article><h2>Free</h2><h3>$0</h3><p>Basic moderation and FAQ.</p></article>
+        <article class="featured"><h2>Business</h2><h3>$49/mo</h3><p>AI moderator, Pulse reports, unlimited communities.</p></article>
+        <article><h2>Enterprise</h2><h3>Custom</h3><p>Large teams and custom integrations.</p></article>
+      </div>
+    </section>
+
+    <section id="settings" class="page">
+      <div class="panel">
+        <h2>Community Settings</h2>
+        <div class="form">
+          <label>Community name<input value="Crypto Titans"></label>
+          <label>Welcome message<textarea>Welcome {name} to {project}! 🎉</textarea></label>
+          <label>AI personality<textarea>Friendly, helpful, clear, professional.</textarea></label>
+          <button class="primary">Save Settings</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
